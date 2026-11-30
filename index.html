@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LabFlow - University Lab Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-icon">⚗</div>
+                <div><h2>LabFlow</h2><p>University Lab Portal</p></div>
+            </div>
+
+            <p class="side-heading">WORKSPACE</p>
+            <nav>
+                <a class="active" href="#dashboard">⌂ <span>Dashboard</span></a>
+                <a href="#booking">＋ <span>Book a Slot</span></a>
+                <a href="#bookings">▣ <span>All Bookings</span><small>12</small></a>
+                <a href="#schedule">▦ <span>Lab Schedule &amp; Capacity</span></a>
+            </nav>
+
+            <div class="capacity-box">
+                <p>TODAY'S CAPACITY <b>2%</b></p>
+                <div class="capacity-line"><span></span></div>
+                <strong>329</strong> lab workstations available across 6 university labs today.
+            </div>
+
+            <div class="sidebar-bottom">
+                <div class="mode">☼ &nbsp; Light Mode <span>●</span></div>
+                <div class="profile"><div class="avatar">LC</div><div><b>Lab Coordinator</b><p>Academic Session 2026-27</p></div></div>
+            </div>
+        </aside>
+
+        <main class="main">
+            <header class="topbar">
+                <div><h1>Dashboard</h1><p>Real-time overview of practical lab slots &amp; utilization</p></div>
+                <div class="top-actions"><a href="#bookings">⇩ Export CSV</a><a href="#dashboard">⟳ Reset Demo Data</a><a class="new-button" href="#booking">＋ New Booking</a></div>
+            </header>
+
+            <section id="dashboard" class="content">
+                <div class="stats">
+                    <div class="stat"><p>Total Bookings</p><strong>12</strong><small>All recorded lab slots</small><i>▣</i></div>
+                    <div class="stat"><p>Confirmed Slots</p><strong>4</strong><small>Approved &amp; ready</small><i>✓</i></div>
+                    <div class="stat"><p>Pending Approvals</p><strong>3</strong><small>Awaiting coordinator</small><i>◷</i></div>
+                    <div class="stat"><p>In Progress / Done</p><strong>4</strong><small>Active &amp; completed labs</small><i>ϟ</i></div>
+                    <div class="stat"><p>Available Seats Today</p><strong>329</strong><small>Out of 338 daily slots</small><i>▤</i></div>
+                </div>
+
+                <div class="two-columns">
+                    <div class="panel utilization">
+                        <div class="panel-title"><div><h2>Lab Utilization Overview</h2><p>Active seat occupancy across all 6 university laboratories</p></div><a href="#schedule">View Full Matrix →</a></div>
+                        <div class="lab-progress"><div><b>Computer &amp; Cloud Lab</b><span>3 / 16 seats (19%)</span></div><div class="bar"><i style="width:19%"></i></div></div>
+                        <div class="lab-progress"><div><b>AI &amp; Robotics Lab</b><span>2 / 12 seats (17%)</span></div><div class="bar"><i style="width:17%"></i></div></div>
+                        <div class="lab-progress"><div><b>Electronics &amp; IoT Lab</b><span>2 / 12 seats (17%)</span></div><div class="bar"><i style="width:17%"></i></div></div>
+                        <div class="lab-progress"><div><b>Physics Optics Lab</b><span>1 / 12 seats (8%)</span></div><div class="bar"><i style="width:8%"></i></div></div>
+                        <div class="lab-progress"><div><b>Chemistry Lab</b><span>1 / 16 seats (6%)</span></div><div class="bar"><i style="width:6%"></i></div></div>
+                        <div class="lab-progress"><div><b>AutoCAD &amp; Design Lab</b><span>2 / 16 seats (13%)</span></div><div class="bar"><i style="width:13%"></i></div></div>
+                    </div>
+                    <div class="panel breakdown">
+                        <h2>Booking Status Breakdown</h2><p>Live distribution of workflow stages</p>
+                        <div class="status-bar"><i></i><i></i><i></i><i></i><i></i></div>
+                        <p class="legend purple">● <span>Confirmed</span><b>4 (33%)</b></p>
+                        <p class="legend yellow">● <span>Pending</span><b>3 (25%)</b></p>
+                        <p class="legend blue">● <span>In Progress</span><b>2 (17%)</b></p>
+                        <p class="legend green">● <span>Completed</span><b>2 (17%)</b></p>
+                        <p class="legend pink">● <span>Cancelled</span><b>1 (8%)</b></p>
+                    </div>
+                </div>
+
+                <div class="panel sessions">
+                    <div class="panel-title"><div><h2>Today's Lab Sessions</h2><p>Scheduled for Mon, 30 Nov, 2026</p></div><a href="#bookings">Manage All Records →</a></div>
+                    <div class="session-row"><b>09:00 AM – 11:00 AM</b><span>Computer &amp; Cloud Lab</span><em class="confirmed">Confirmed</em></div>
+                    <div class="session-row"><b>11:15 AM – 01:15 PM</b><span>AI &amp; Robotics Lab</span><em class="pending">Pending</em></div>
+                    <div class="session-row"><b>02:00 PM – 04:00 PM</b><span>Physics Optics Lab</span><em class="progress">In Progress</em></div>
+                </div>
+            </section>
+
+            <section id="booking" class="content section-gap">
+                <div class="section-heading"><h1>Book a Lab Slot</h1><p>Reserve an available workstation with live conflict detection</p></div>
+                <div class="booking-layout">
+                    <div class="panel form-panel">
+                        <h2>New Practical Lab Booking</h2><p>Complete all required fields marked with <b class="red">*</b> and select an available workstation.</p>
+                        <h3>① &nbsp; STUDENT INFORMATION</h3>
+                        <form>
+                            <div class="form-grid">
+                                <label>Student Full Name <b>*</b><input type="text" placeholder="e.g., Aarav Sharma"></label>
+                                <label>Registration / Roll No. <b>*</b><input type="text" placeholder="E.G., 12617798 OR REG-2026-01"></label>
+                                <label>University Email <b>*</b><input type="email" placeholder="student@university.edu"></label>
+                                <label>Department / Branch <b>*</b><select><option>Select Department</option><option>CSE</option><option>ECE</option><option>Mechanical</option></select></label>
+                            </div>
+                            <hr><h3>② &nbsp; LABORATORY &amp; SCHEDULE</h3>
+                            <label>Laboratory Category <b>*</b><select><option>Computer &amp; Cloud Lab (Block A • CS-101 • 16 Seats)</option><option>AI &amp; Robotics Lab</option><option>Electronics &amp; IoT Lab</option><option>Physics Optics Lab</option><option>Chemistry Lab</option><option>AutoCAD &amp; Design Lab</option></select></label>
+                            <div class="form-grid">
+                                <label>Practical Date <b>*</b><input type="date" value="2026-11-30"></label>
+                                <label>Time Slot <b>*</b><select><option>09:00 AM - 11:00 AM</option><option>11:15 AM - 01:15 PM</option><option>02:00 PM - 04:00 PM</option><option>04:15 PM - 06:15 PM</option></select></label>
+                            </div>
+                            <label>Experiment / Practical Title <input type="text" placeholder="e.g., Docker Microservices Deployment &amp; Load Balancing"></label>
+                            <label>Purpose / Notes <textarea rows="3" placeholder="Write a short note..."></textarea></label>
+                            <button type="button">Submit Booking Request →</button>
+                        </form>
+                    </div>
+                    <div class="panel seat-panel"><h2>③ &nbsp; Workstation Seat Picker</h2><p>Computer &amp; Cloud Lab • Mon, 30 Nov, 2026 • 09:00 AM - 11:00 AM</p><div class="seat-key"><span>🟢 Available</span><span>🟣 Selected</span><span>⚫ Occupied</span></div><div class="desk">INSTRUCTOR DESK &amp; PROJECTOR SCREEN</div><div class="seats">
+                        <a>W-01<small>Free</small></a><a>W-02<small>Free</small></a><a class="occupied">W-03<small>Booked</small></a><a>W-04<small>Free</small></a>
+                        <a>W-05<small>Free</small></a><a class="occupied">W-06<small>Booked</small></a><a>W-07<small>Free</small></a><a>W-08<small>Free</small></a>
+                        <a>W-09<small>Free</small></a><a>W-10<small>Free</small></a><a>W-11<small>Free</small></a><a>W-12<small>Free</small></a>
+                        <a>W-13<small>Free</small></a><a>W-14<small>Free</small></a><a>W-15<small>Free</small></a><a>W-16<small>Free</small></a>
+                    </div></div>
+                </div>
+            </section>
+
+            <section id="bookings" class="content section-gap">
+                <div class="section-heading"><h1>All Bookings</h1><p>Search, filter, update, and track all student lab records</p></div>
+                <div class="panel table-panel">
+                    <div class="filters"><input type="search" placeholder="Search ID, student, roll no., experiment..."><select><option>All Statuses</option><option>Confirmed</option><option>Pending</option></select><select><option>All Dates</option></select><select><option>Recently Added</option></select></div>
+                    <div class="chips"><span>All Labs &nbsp;12</span><span>Computer &amp; Cloud Lab &nbsp;3</span><span>AI &amp; Robotics Lab &nbsp;2</span><span>Electronics &amp; IoT Lab &nbsp;2</span><span>Physics Optics Lab &nbsp;1</span><span>Chemistry Lab &nbsp;2</span><span>AutoCAD &amp; Design Lab &nbsp;2</span></div>
+                    <p class="muted">Showing 12 of 12 bookings</p>
+                    <table><tr><th>BOOKING ID</th><th>STUDENT &amp; DEPT</th><th>LAB &amp; SEAT</th><th>SCHEDULE</th><th>EXPERIMENT</th><th>STATUS</th></tr>
+                        <tr><td>LAB-2052</td><td><b>Tanya Kapoor</b><small>REG-2026-312 • Chemistry</small></td><td>Chemistry Lab<small>Seat W-03 • Science Wing</small></td><td>Wed, 02 Dec, 2026<small>11:15 AM - 01:15 PM</small></td><td>UV-Vis Spectrophotometry</td><td><em class="cancelled">Cancelled</em></td></tr>
+                        <tr><td>LAB-2049</td><td><b>Harshvardhan Singh</b><small>REG-2026-088 • ECE</small></td><td>Electronics &amp; IoT Lab<small>Seat W-07 • Block C</small></td><td>Tue, 01 Dec, 2026<small>02:00 PM - 04:00 PM</small></td><td>Op-Amp Active Bandpass Filter</td><td><em class="pending">Pending</em></td></tr>
+                        <tr><td>LAB-2048</td><td><b>Neha Choudhary</b><small>12616904 • AI &amp; Data Science</small></td><td>AI &amp; Robotics Lab<small>Seat W-04 • Block B</small></td><td>Tue, 01 Dec, 2026<small>09:00 AM - 11:00 AM</small></td><td>Autonomous Line-Follower PID</td><td><em class="confirmed">Confirmed</em></td></tr>
+                        <tr><td>LAB-2047</td><td><b>Devansh Kulkarni</b><small>12618330 • CSE</small></td><td>Computer &amp; Cloud Lab<small>Seat W-06 • Block A</small></td><td>Mon, 30 Nov, 2026<small>09:00 AM - 11:00 AM</small></td><td>REST API Load Testing</td><td><em class="progress">In Progress</em></td></tr>
+                        <tr><td>LAB-2046</td><td><b>Priya Nair</b><small>REG-2026-219 • Mechanical</small></td><td>AutoCAD &amp; Design Lab<small>Seat W-04 • Block D</small></td><td>Mon, 30 Nov, 2026<small>04:15 PM - 06:15 PM</small></td><td>3D Spur Gear Assembly</td><td><em class="confirmed">Confirmed</em></td></tr>
+                    </table>
+                </div>
+            </section>
+
+            <section id="schedule" class="content section-gap">
+                <div class="section-heading"><h1>Lab Schedule &amp; Capacity</h1><p>Visual availability matrix across all university laboratories</p></div>
+                <div class="panel schedule-panel"><h2>Lab &amp; Seat Availability Matrix</h2><p>Click any available time slot cell to prefill a booking for that lab and time.</p>
+                    <table class="matrix"><tr><th>Laboratory &amp; Room</th><th>09:00 AM - 11:00 AM</th><th>11:15 AM - 01:15 PM</th><th>02:00 PM - 04:00 PM</th><th>04:15 PM - 06:15 PM</th></tr>
+                    <tr><td>Computer &amp; Cloud Lab<small>Block A • CS-101 • 16 Workstations</small></td><td>2 / 16<small>Open • 14 free</small></td><td>0 / 16<small>Open • 16 free</small></td><td>0 / 16<small>Open • 16 free</small></td><td>0 / 16<small>Open • 16 free</small></td></tr>
+                    <tr><td>AI &amp; Robotics Lab<small>Block B • AI-204 • 12 Workstations</small></td><td>0 / 12<small>Open • 12 free</small></td><td>1 / 12<small>Open • 11 free</small></td><td>0 / 12<small>Open • 12 free</small></td><td>0 / 12<small>Open • 12 free</small></td></tr>
+                    <tr><td>Electronics &amp; IoT Lab<small>Block C • EC-108 • 12 Workstations</small></td><td>0 / 12<small>Open • 12 free</small></td><td>1 / 12<small>Open • 11 free</small></td><td>0 / 12<small>Open • 12 free</small></td><td>0 / 12<small>Open • 12 free</small></td></tr>
+                    <tr><td>Physics Optics Lab<small>Science Wing • PH-102 • 12 Workstations</small></td><td>0 / 12<small>Open • 12 free</small></td><td>0 / 12<small>Open • 12 free</small></td><td>1 / 12<small>Open • 11 free</small></td><td>0 / 12<small>Open • 12 free</small></td></tr>
+                    <tr><td>Chemistry Lab<small>Science Wing • CH-201 • 16 Workstations</small></td><td>0 / 16<small>Open • 16 free</small></td><td>0 / 16<small>Open • 16 free</small></td><td>1 / 16<small>Open • 15 free</small></td><td>0 / 16<small>Open • 16 free</small></td></tr>
+                    <tr><td>AutoCAD &amp; Design Lab<small>Block D • ME-305 • 16 Workstations</small></td><td>0 / 16<small>Open • 16 free</small></td><td>0 / 16<small>Open • 16 free</small></td><td>0 / 16<small>Open • 16 free</small></td><td>1 / 16<small>Open • 15 free</small></td></tr></table>
+                </div>
+                <h2 class="directory-title">University Laboratory Directory</h2>
+                <div class="directory">
+                    <div class="panel"><small>Block A • CS-101</small><h2>Computer &amp; Cloud Lab</h2><p>Lab In-Charge: Dr. R. K. Verma</p><p>High-spec Workstations, Docker, Kubernetes, Linux VMs</p><b>3 active bookings</b></div>
+                    <div class="panel"><small>Block B • AI-204</small><h2>AI &amp; Robotics Lab</h2><p>Lab In-Charge: Prof. Meera Nair</p><p>RTX GPU Rigs, ROS2 Kits, Vision Sensors, PyTorch</p><b>2 active bookings</b></div>
+                    <div class="panel"><small>Block C • EC-108</small><h2>Electronics &amp; IoT Lab</h2><p>Lab In-Charge: Dr. Sandeep Gill</p><p>Digital Oscilloscopes, ESP32/Arduino Kits, Logic Analyzers</p><b>2 active bookings</b></div>
+                    <div class="panel"><small>Science Wing • PH-102</small><h2>Physics Optics Lab</h2><p>Lab In-Charge: Dr. Ananya Sen</p><p>Laser Interferometers, Spectrometers, Optical Benches</p></div>
+                    <div class="panel"><small>Science Wing • CH-201</small><h2>Chemistry Lab</h2><p>Lab In-Charge: Prof. Harpreet Kaur</p><p>Fume Hoods, Titration Benches, pH &amp; Spectrophotometers</p></div>
+                    <div class="panel"><small>Block D • ME-305</small><h2>AutoCAD &amp; Design Lab</h2><p>Lab In-Charge: Prof. Vikram Joshi</p><p>Dual-Monitor CAD Stations, SolidWorks, ANSYS, 3D Printer</p></div>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
